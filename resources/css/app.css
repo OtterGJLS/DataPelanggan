@@ -1,0 +1,11 @@
+body {
+    background-color: #f4f7f6;
+}
+
+.card-header {
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-weight: 0.9rem;
+    line-height: 1.6;
+    background-color: #e9ecef;
+}
